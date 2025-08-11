@@ -1,0 +1,20 @@
+{
+  "name": "Resume/Notes",
+  "slug": "resume",
+  "topics": [
+    {
+      "slug": "bullets",
+      "title": "Impact Bullets",
+      "questions": [
+        {
+          "id": "star-1",
+          "title": "Write 1 STAR bullet",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

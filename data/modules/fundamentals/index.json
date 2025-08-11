@@ -1,0 +1,34 @@
+{
+  "name": "Fundamentals",
+  "slug": "fundamentals",
+  "topics": [
+    {
+      "slug": "dbms_indexes",
+      "title": "DBMS Indexes",
+      "questions": [
+        {
+          "id": "b-tree",
+          "title": "B-Tree vs Hash Index",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "slug": "networking_tcp",
+      "title": "TCP Basics",
+      "questions": [
+        {
+          "id": "three-way",
+          "title": "3-way handshake",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

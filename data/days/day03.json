@@ -1,0 +1,58 @@
+{
+  "id": 3,
+  "date": "2025-08-13",
+  "targets": {
+    "dsa": {
+      "problems": [
+        {
+          "id": "two-sum",
+          "title": "Two Sum",
+          "difficulty": "Easy",
+          "importance": "High",
+          "done": false,
+          "link": "https://leetcode.com/problems/two-sum/"
+        },
+        {
+          "id": "lru-cache",
+          "title": "LRU Cache",
+          "difficulty": "Medium",
+          "importance": "High",
+          "done": false,
+          "link": "https://leetcode.com/problems/lru-cache/"
+        },
+        {
+          "id": "min-window",
+          "title": "Minimum Window Substring",
+          "difficulty": "Hard",
+          "importance": "Medium",
+          "done": false,
+          "link": "https://leetcode.com/problems/minimum-window-substring/"
+        }
+      ]
+    },
+    "system_design": {
+      "task": "Load Balancing vs Reverse Proxy",
+      "done": false,
+      "importance": "High",
+      "link": ""
+    },
+    "tech_stack": {
+      "task": "AWS Lambda event model",
+      "done": false,
+      "importance": "Medium",
+      "link": ""
+    },
+    "fundamentals": {
+      "task": "DBMS: Indexes vs Hashing",
+      "done": false,
+      "importance": "Medium",
+      "link": ""
+    },
+    "resume": {
+      "task": "Refine 1 STAR bullet",
+      "done": false,
+      "importance": "Medium"
+    }
+  },
+  "notes": ""
+}

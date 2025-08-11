@@ -1,0 +1,48 @@
+{
+  "name": "System Design",
+  "slug": "system_design",
+  "topics": [
+    {
+      "slug": "load_balancing",
+      "title": "Load Balancing",
+      "questions": [
+        {
+          "id": "lb-theory",
+          "title": "LB strategies (RR/LC/HC)",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": ""
+        },
+        {
+          "id": "reverse-proxy",
+          "title": "Reverse Proxy vs LB",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "slug": "caching",
+      "title": "Caching",
+      "questions": [
+        {
+          "id": "cache-evict",
+          "title": "Eviction (LRU/LFU)",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": ""
+        },
+        {
+          "id": "cache-coherency",
+          "title": "Coherency & TTL",
+          "difficulty": "Hard",
+          "importance": "Medium",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

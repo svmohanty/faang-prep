@@ -1,0 +1,41 @@
+{
+  "name": "Tech Stack",
+  "slug": "tech_stack",
+  "topics": [
+    {
+      "slug": "aws_lambda",
+      "title": "AWS Lambda",
+      "questions": [
+        {
+          "id": "lambda-events",
+          "title": "Event sources",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": ""
+        },
+        {
+          "id": "lambda-coldstart",
+          "title": "Cold starts",
+          "difficulty": "Medium",
+          "importance": "Medium",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "slug": "node_streams",
+      "title": "Node Streams",
+      "questions": [
+        {
+          "id": "stream-types",
+          "title": "Readable/Writable/Transform",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

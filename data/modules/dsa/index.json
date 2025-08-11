@@ -1,0 +1,62 @@
+{
+  "name": "DSA",
+  "slug": "dsa",
+  "topics": [
+    {
+      "slug": "arrays",
+      "title": "Arrays",
+      "questions": [
+        {
+          "id": "two-sum",
+          "title": "Two Sum",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": "https://leetcode.com/problems/two-sum/"
+        },
+        {
+          "id": "max-subarray",
+          "title": "Maximum Subarray",
+          "difficulty": "Easy",
+          "importance": "Medium",
+          "link": "https://leetcode.com/problems/maximum-subarray/"
+        },
+        {
+          "id": "product-except",
+          "title": "Product of Array Except Self",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": "https://leetcode.com/problems/product-of-array-except-self/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "slug": "graphs",
+      "title": "Graphs",
+      "questions": [
+        {
+          "id": "bfs",
+          "title": "BFS Traversal",
+          "difficulty": "Easy",
+          "importance": "High",
+          "link": ""
+        },
+        {
+          "id": "dijkstra",
+          "title": "Dijkstra",
+          "difficulty": "Medium",
+          "importance": "High",
+          "link": ""
+        },
+        {
+          "id": "bellman-ford",
+          "title": "Bellman-Ford",
+          "difficulty": "Hard",
+          "importance": "Medium",
+          "link": ""
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

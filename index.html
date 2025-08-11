@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>FAANG Prep Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">FAANG Prep • 45 Days</div>
+  <nav class="tabs">
+    <button class="tab active" data-view="dashboard">Dashboard</button>
+    <button class="tab" data-view="modules">Modules</button>
+    <button class="tab" data-view="days">Days</button>
+    <button class="tab" data-view="notes">Notes</button>
+  </nav>
+  <div class="io">
+    <button id="exportBtn" class="pill">Export</button>
+    <label class="pill">Import <input type="file" id="importInput" accept="application/json" hidden></label>
+    <button id="resetBtn" class="pill danger">Reset</button>
+  </div>
+</header>
+
+<main id="app">
+  <section id="dashboard" class="view active">
+    <h1>Overall</h1>
+    <div id="overallRings" class="rings"></div>
+    <div id="warnings" class="warnings"></div>
+    <div class="grid two">
+      <div class="card">
+        <h2>Today</h2>
+        <ul id="todayTasks" class="tasks"></ul>
+      </div>
+      <div class="card">
+        <h2>Streak & Deadlines</h2>
+        <div id="streak"></div>
+        <div id="deadlines"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="view">
+    <h1>Modules</h1>
+    <div id="moduleGrid" class="grid four"></div>
+    <div id="moduleDetail" class="drawer hidden">
+      <div class="drawer-inner">
+        <button class="close" id="closeModule">✕</button>
+        <h2 id="modTitle"></h2>
+        <div id="modRing" class="rings"></div>
+        <div id="topicList" class="grid two"></div>
+      </div>
+    </div>
+    <div id="topicDetail" class="drawer hidden">
+      <div class="drawer-inner">
+        <button class="close" id="closeTopic">✕</button>
+        <h3 id="topicTitle"></h3>
+        <ul id="questionList" class="tasks"></ul>
+        <div class="tips">
+          <h4>Notes / Tips</h4>
+          <textarea id="topicNotes" rows="8" placeholder="Quick interview notes..."></textarea>
+          <button id="saveTopicNotes" class="pill">Save Notes</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="days" class="view">
+    <h1>Days</h1>
+    <div id="dayList" class="grid three"></div>
+    <div id="dayDetail" class="drawer hidden">
+      <div class="drawer-inner">
+        <button class="close" id="closeDay">✕</button>
+        <h2 id="dayTitle"></h2>
+        <ul id="dayTasks" class="tasks"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="view">
+    <h1>Notes</h1>
+    <textarea id="notesInput" placeholder="Hot tricks, pitfalls, formulae..." rows="12"></textarea>
+  </section>
+</main>
+
+<footer class="footer">Built for GitHub Pages • Local data is saved in your browser (Export for backup)</footer>
+
+<script src="scripts/app.js"></script>
+</body>
+</html>
